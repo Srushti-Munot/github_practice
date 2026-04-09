@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini App</title>
+  <style>
+    .container {
+      display: flex;
+      justify-content: center;
+    }
+
+    button {
+      padding: 10px;
+      background-color: blue;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <button id="clickBtn">Calculate</button>
+</div>
+
+<p id="output"></p>
+
+<script>
+  const btn = document.getElementById("clickBtn");
+
+  btn.addEventListener("click", function() {
+    let result = 10 - 5;
+    document.getElementById("output").innerText = "Answer: " + result;
+  });
+</script>
+
+</body>
+</html>
